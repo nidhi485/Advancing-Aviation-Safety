@@ -1,0 +1,11 @@
+.venv/
+aviation_venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+media/
+staticfiles/
+*.mp4
+.venv/
+aviation_system/settings.py
